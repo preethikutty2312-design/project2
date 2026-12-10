@@ -1,0 +1,125 @@
+*{
+  font-size: 10px;
+}
+header, footer{
+    background: -webkit-linear-gradient(left,orange,blue,wheat);
+    color: white;
+    padding:5px;
+    text-align:center;
+}
+
+header h1{
+    font-family: cursive;
+    text-transform: uppercase;
+    text-shadow: 5px 5px 5px black;
+    display: inline;
+}
+footer{
+    margin-top:10px;
+}
+#main{
+    min-height: 500px;
+    padding: 5px;
+    
+}
+
+#main h2{
+    color: orangered;
+    text-align:center;
+}
+.middle{
+    width: 250px;
+    margin: 0px auto;
+    
+}
+
+header img{
+    height:100px;
+    width:150px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+header div{
+    text-align:right;
+    padding-right: 10px;
+    
+}
+#gallary{
+            display:flex;
+            gap:10px;
+            flex-wrap: wrap;
+            width: 80%;
+            margin: 0px auto;
+            justify-content: left;
+            background-color: wheat;
+            padding:10px;
+        }
+#gallary div{
+            width: 250px;
+            border: 1px solid blue;
+            text-align:center;
+            padding:10px;
+            box-shadow: 5px 5px 5px black;
+            background-color: beige;
+        }
+
+#gallary div img{
+            height: 100px;
+            width: 150px;
+            transition: all 2s;
+        }
+#gallary div img:hover{
+            transform: scale(0.5);
+        }
+.hasoffer{
+            text-decoration: line-through;
+        }
+#gallary div ul li{
+            text-align:left;
+        }
+nav{
+            background-color: black;
+            padding: 10px;
+        }
+
+nav a{
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            margin:10px;
+          }
+
+.pdetails img{
+            width: 200px;
+            height: 300px;
+            
+        }
+
+.description{
+            text-align: justify;
+        }
+.title{
+            text-align: center;
+            color: orangered;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+table{
+            border-collapse: collapse;
+            margin: 0px auto;
+        }
+        thead tr{
+            background-color: red;
+            color: white;
+        }
+        th, td{
+            padding:10px;
+        }
+        tbody tr:nth-child(odd){
+            background-color:wheat;
+        }
+        tbody tr:nth-child(even){
+            background-color:eige;
+        }
